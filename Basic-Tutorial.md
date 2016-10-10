@@ -2,7 +2,7 @@
 
 
 
-# The basics #
+## The basics 
 
 
 Pyprocessing uses the same coordinate system of Processing, which means that the y axis is directed down. If desired, the user can invert the axis by following these steps:
@@ -21,13 +21,10 @@ coordInversionHack = False
 
 As usual, the x axis has a left to right direction. This means that the coordinate (0,0) is located at the top left corner of the screen. While the user can chose how the y axis is directed, this tutorial will show how the examples are shown without the inversion.
 
-
-
 ---
 
 
-
-# Hello World #
+## Hello World 
 
 
 Now we are ready to run our first example and understand how it works. First, create a file and rename it "helloworld.py", then open it with a text editor and insert the following code:
