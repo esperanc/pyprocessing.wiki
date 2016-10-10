@@ -81,7 +81,7 @@ Due to how pyprocessing is structured, this function call is needed to start the
 
 
 
-# Geometric shapes #
+## Geometric shapes 
 
 
 Pyprocessing has many other 2D primitives (geometric shapes), which will be covered in this section.
@@ -142,7 +142,7 @@ you'll always draw a line starting at (20,50) headed all the way to the right en
 
 
 
-# Colors #
+## Colors 
 
 
 In pyprocessing, we represent colors with the ARGB system, which will be explained briefly in this section.
@@ -246,7 +246,7 @@ run()
 
 
 
-# Line and border attributes #
+## Line and border attributes
 
 
 In this short section we'll introduce three new simple functions, called strokeCap(), strokeJoin() and strokeWeight(). With them, you can add a pretty cool effect to your geometric shapes, and on the top of that, they're very easy to understand and use.
@@ -307,7 +307,7 @@ run()
 
 
 
-# Continuous applications #
+## Continuous applications
 
 
 In this section you'll learn how to create continuous applications instead of static ones, giving a lot of power to you new user of pyprocessing. Continuous  applications are ones with changing proprieties, for example a triangle that moves around, or an ellipse that gets bigger and then smaller. To use this tool at its full power, you need to learn programming at a reasonable level - and the more you learn, the more you can do with that.
@@ -465,7 +465,7 @@ There's no need to worry if you feel unsafe when working with such mathematical 
 
 
 
-# Interactions #
+## Interactions
 
 
 This is another powerful section, and here you'll learn how to make the user interact with your continuous application by using the mouse and the keyboard.
@@ -631,7 +631,7 @@ for i,j in coords: point(i,j)
 
 
 
-# Images #
+## Images 
 
 
 This section is dedicated to images in general. Images are simply a big amount of color values, each representing one pixel. A 800x600 image, for example, has 800 pixels in width and 600 in height, thus a grand total of 480000 pixels. Each pixel is nothing more than a color value - ARGB.
@@ -789,7 +789,7 @@ Don't try to run this example with large images because this is a very slow way 
 
 
 
-# Transforms #
+## Transforms
 
 
 The transform functions are powerful tools to help you make your application without having to do much math, and give you more control regarding the coordinates of your window. In this section we're going to learn how to use scale(), translate() and rotate(), altough there are other powerful functions that are going to be covered later in other sections.
