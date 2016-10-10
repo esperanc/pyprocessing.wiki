@@ -75,4 +75,4 @@ sudo python setup.py install
 ## Usage
 
 There are several example programs in the examples folder that you may try. You can find in the wiki [[some quick instructions on how to write a pyprocessing application|Writing a pyprocessing application]], a [[tutorial|Tutorial]]
-and a short [[list of commands|Command list]].
+and a short [[list of commands and functions|Quick Reference]].
