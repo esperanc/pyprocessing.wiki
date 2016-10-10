@@ -1,6 +1,6 @@
 Welcome to the pyprocessing wiki!
 
-# WHAT IS THIS? #
+# What is this?
 
 The pyprocessing project provides a Python package that creates an environment
 for graphics applications that closely resembles that of the Processing system.
@@ -19,13 +19,13 @@ will appeal to people who want to easily program and interact with computer
 generated imagery. It is also meant to help teaching computer programming by
 making it possible to write compact code with rich visual semantics.
 
-# WHAT ARE THE REQUIREMENTS? #
+# What are the requirements?
 
 In essence, all you need is the pyglet package (see www.pyglet.org) and its
 requirements, i.e., OpenGL and Python (2.5 or 2.6). If you are able to run
 pyglet's sample programs, you are in good shape to run pyprocessing.
 
-# HOW TO INSTALL IT? #
+# Installation
 
 Download the source distribution and put
 the pyprocessing directory (the one which contains `__init__.py`, `attribs.py`,
@@ -44,7 +44,7 @@ instance, you might have to type:
 sudo python setup.py install
 ```
 
-# HOW TO USE IT? #
+# Usage
 
 There are several example programs in the examples folder that you may try.
 You may also take a look at the project wiki for simple usage instructions.
