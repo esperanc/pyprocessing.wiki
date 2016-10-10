@@ -1,4 +1,3 @@
-# Writing a pyprocessing application #
 
 Pyprocessing works in much the same fashion as [Processing](http://www.processing.org). In fact, most functions in pyprocessing mimic the equivalent Processing functions to the letter. If you are familiar with Processing and Python, you already know almost everything you need to write pyprocessing applications. To cut a long story short, the only thing you need to do is to _import_ the pyprocessing package, write the rest of your code using pyprocessing functions and data structures, and call `run()`.
 
